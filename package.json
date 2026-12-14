@@ -1,0 +1,20 @@
+{
+  "name": "claude-cartoon-shorts-studio",
+  "version": "1.0.0",
+  "description": "Free open-source Claude Code skill to build viral 3D cartoon Shorts (2D expressive characters in painted 3D Three.js worlds) with automatic free edge-tts neural voiceover, word-level timings, procedural SFX, and automated visual QA.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "qa": "node scripts/qa_check.mjs",
+    "render": "node scripts/render_short.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^23.10.0",
+    "vite": "^6.0.0"
+  },
+  "license": "MIT"
+}
